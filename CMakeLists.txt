@@ -5,13 +5,19 @@ find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets)
 
 qt_standard_project_setup()
 
+set(CMAKE_AUTOUIC_SEARCH_PATHS ${CMAKE_CURRENT_SOURCE_DIR}/ui)
+
 qt_add_executable(crypto_tracker
     WIN32 MACOSX_BUNDLE
-    main.cpp
-    mainwindow.cpp
-    mainwindow.h
-    mainwindow.ui
-    .gitignore
+    src/main.cpp
+    src/mainwindow.cpp
+    header/mainwindow.h
+    ui/mainwindow.ui
+)
+
+target_include_directories(crypto_tracker
+    PRIVATE
+        ${CMAKE_CURRENT_SOURCE_DIR}/header
 )
 
 target_link_libraries(crypto_tracker
