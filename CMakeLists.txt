@@ -13,6 +13,10 @@ qt_add_executable(crypto_tracker
     src/mainwindow.cpp
     header/mainwindow.h
     ui/mainwindow.ui
+    header/MarketAsset.h
+    header/CryptoCoin.h
+    src/CryptoCoin.cpp
+    src/MarketAsset.cpp
 )
 
 target_include_directories(crypto_tracker
