@@ -1,0 +1,59 @@
+# Qt Creator user-specific files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.autosave
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+
+# Build directories
+build/
+build-*/
+cmake-build-*/
+debug/
+release/
+Debug/
+Release/
+
+# Compiled Object files and executables
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.[0-9]*
+*.a
+*.dll
+*.dylib
+*.exe
+*.app
+*.pdb
+*.ilk
+*.exp
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# QMake generated files
+Makefile
+Makefile.*
+*.qmake.stash
+.qmake.cache
+
+# OS-specific files
+.DS_Store
+Thumbs.db
