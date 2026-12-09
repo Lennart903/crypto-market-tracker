@@ -9,7 +9,7 @@ CryptoCoin::CryptoCoin()
 
 CryptoCoin::CryptoCoin(std::string id, std::string symbol, std::string name,
                        double price, double marketCap)
-    : MarketAsset(std::move(id), std::move(symbol), std::move(name), price, 2),
+    : MarketAsset(std::move(id), std::move(symbol), std::move(name), price),
       m_marketCap(marketCap) {}
 
 CryptoCoin::CryptoCoin(const CryptoCoin& other)
